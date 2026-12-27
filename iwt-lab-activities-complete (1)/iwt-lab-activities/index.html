@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Introduction to Web Technologies — interactive practical lab manual." />
+  <meta name="theme-color" content="#10182b" />
+  <title>IWT Lab Activities | Practical Manual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="IWT Lab Activities home">
+        <span class="brand-mark">W</span>
+        <span><strong>web<span>lab</span></strong><small>INTRO TO WEB TECHNOLOGIES</small></span>
+      </a>
+      <div class="side-label">LEARNING SPACE</div>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#home" data-home-link><span class="nav-icon">⌂</span> Overview</a>
+        <div class="side-label nav-section-label">PRACTICALS <span>08</span></div>
+        <div id="side-practicals" class="side-practicals"></div>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span class="help-icon">✦</span>
+          <strong>Keep building.</strong>
+          <p>Learn by exploring, creating and testing.</p>
+        </div>
+        <div class="sidebar-foot">INTRODUCTION TO WEB TECHNOLOGIES <span>•</span> LAB MANUAL</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb"><span>Learning space</span><b>/</b><strong id="breadcrumb-current">Overview</strong></div>
+        <div class="top-actions">
+          <span class="course-pill"><i></i> Practical course</span>
+          <a class="github-link" href="https://github.com/new" target="_blank" rel="noreferrer">↗ GitHub</a>
+        </div>
+      </header>
+
+      <section id="home-view" class="view">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> YOUR HANDS-ON LEARNING SPACE</div>
+            <h1>Build your understanding<br>of the <em>web.</em></h1>
+            <p>A practical guide to the technologies, tools and ideas that power the modern internet.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#practical-1">Explore practicals <span>→</span></a>
+              <span class="hero-note"><span class="pulse-dot"></span> 8 practical activities</span>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orb orb-one"></div><div class="orb orb-two"></div>
+            <div class="code-window">
+              <div class="window-top"><span></span><span></span><span></span><label>web_basics.html</label></div>
+              <div class="code-lines">
+                <p><i>01</i> <b class="pink">&lt;html&gt;</b></p>
+                <p><i>02</i> &nbsp; <b class="blue">&lt;body&gt;</b></p>
+                <p><i>03</i> &nbsp;&nbsp; <b class="gold">&lt;h1&gt;</b>Hello, web!<b class="gold">&lt;/h1&gt;</b></p>
+                <p><i>04</i> &nbsp; <b class="blue">&lt;/body&gt;</b></p>
+                <p><i>05</i> <b class="pink">&lt;/html&gt;</b></p>
+              </div>
+              <div class="code-status"><span>●</span> All systems ready <b>HTML</b></div>
+            </div>
+            <div class="floating-tag tag-html">〈/〉 HTML</div>
+            <div class="floating-tag tag-css">✳ CSS</div>
+            <div class="floating-tag tag-js">JS</div>
+          </div>
+          <div class="hero-grid"></div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow dark-eyebrow">THE COURSE</div><h2>Practical activities</h2><p>Choose an activity to explore its concepts and workflow.</p></div>
+          <div class="count-box"><strong>08</strong><span>ACTIVITIES</span></div>
+        </div>
+        <div class="practical-grid" id="practical-grid"></div>
+        <footer class="main-footer"><span>WEBLAB <b>·</b> IWT PRACTICAL MANUAL</span><span>Learn. Create. Iterate.</span></footer>
+      </section>
+
+      <section id="detail-view" class="view hidden">
+        <div class="detail-top">
+          <a href="#home" class="back-link">← Back to all practicals</a>
+          <span class="detail-index" id="detail-index">PRACTICAL 01 / 08</span>
+        </div>
+        <div class="detail-hero">
+          <div class="eyebrow"><span></span> PRACTICAL ACTIVITY</div>
+          <h1 id="detail-title"></h1>
+          <p id="detail-subtitle"></p>
+          <div class="detail-meta"><span>◷ Lab activity</span><span>▤ Step-by-step notes</span><span>✦ IWT</span></div>
+        </div>
+        <div id="detail-content" class="detail-content"></div>
+        <div class="detail-pagination"><button id="prev-practical" class="btn btn-quiet">← Previous</button><button id="next-practical" class="btn btn-primary">Next practical →</button></div>
+        <footer class="main-footer"><span>WEBLAB <b>·</b> IWT PRACTICAL MANUAL</span><span>Learn. Create. Iterate.</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="assets/practicals.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
